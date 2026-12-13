@@ -1,6 +1,6 @@
 # Richard A. Perez
 
-Android engineer. Kotlin, Jetpack Compose, and native modules when the UI stack is React Native.
+Android engineer. Kotlin, Jetpack Compose, and native modules when the UI stack is React Native. I have all my favorite games here I have made with limited AI help, sometimes I'll use it to debug things but I am trying to keep AI out of games... utlilty apps may be entirely AI. I really like 'Orbital' so far https://github.com/Richard19Perez77/orbital. 
 
 I build production-shaped apps: camera/ML pipelines, BLE, OAuth/OIDC on mobile, and API-current Android (target 37). I also ship playable games in Compose, Java, and HTML5, and I work in C# when the stack calls for it.
 
