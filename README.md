@@ -4,8 +4,6 @@ Android engineer. Kotlin, Jetpack Compose, and native modules when the UI stack 
 
 I build production-shaped apps: camera/ML pipelines, BLE, OAuth/OIDC on mobile, and API-current Android (target 37). I also ship playable games in Compose, Java, and HTML5, and I work in C# when the stack calls for it.
 
-**Looking at:** Android roles first, React Native (I write the Kotlin side), then C# or JavaScript. Device/scanner/BLE work is a plus.
-
 ## Featured: games
 
 <p>
@@ -24,8 +22,6 @@ I build production-shaped apps: camera/ML pipelines, BLE, OAuth/OIDC on mobile, 
 | [KotlinAnimePuzzles](https://github.com/Richard19Perez77/KotlinAnimePuzzles) | Anime sliding-puzzle game (Kotlin). |
 | [sprite-pixel](https://github.com/Richard19Perez77/sprite-pixel) | Pixel/sprite drawing game (Java). |
 | [AnimeDB](https://github.com/Richard19Perez77/AnimeDB) | Compose, Hilt, Retrofit, MangaDex, clean architecture. |
-
-Also: [Workoutapp](https://github.com/Richard19Perez77/Workoutapp) (BLE), [JetpackSecurityAPI37](https://github.com/Richard19Perez77/JetpackSecurityAPI37), [FinnStock](https://github.com/Richard19Perez77/FinnStock) (MVI), [ColorTimerMaui](https://github.com/Richard19Perez77/ColorTimerMaui) (C# / .NET MAUI), [TimerWithColor](https://github.com/Richard19Perez77/TimerWithColor) (Compose color timer), [ApiUpgrade37](https://github.com/Richard19Perez77/ApiUpgrade37) (Android 17 / API 37).
 
 ## Stack
 
